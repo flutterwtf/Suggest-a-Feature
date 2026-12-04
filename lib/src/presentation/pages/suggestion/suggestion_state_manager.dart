@@ -259,6 +259,11 @@ class SuggestionStateManager extends State<SuggestionManager> {
         shouldResetSelectedCommentId: true,
       ),
     );
+
+    _suggestionRepository.refreshSuggestions(
+      state.suggestion,
+      saveComments: false,
+    );
   }
 
   Future<void> createComment(
